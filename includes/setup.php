@@ -290,6 +290,7 @@ function amcharts_deactivate () {
  * Adding support for oEmbed Live Editor
  */
 
+wp_oembed_add_provider( 'https://live.amcharts.com/*', 'https://live.amcharts.com/oembed/' );
 wp_oembed_add_provider( 'http://live.amcharts.com/*', 'http://live.amcharts.com/oembed/' );
 
 /**
