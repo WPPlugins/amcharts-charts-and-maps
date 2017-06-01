@@ -1,17 +1,19 @@
 <?php
 /**
  * @package amcharts
- * @version 1.1.3
+ * @version 1.1.4
  */
 /*
 Plugin Name: amCharts: Charts and Maps
 Description: Use this plugin to easily add interactive charts and maps using amChart's JavaScript Charts and JavaScript Maps products
 Author: amCharts
-Version: 1.1.3
+Version: 1.1.4
 Author URI: https://www.amcharts.com/
 License: GPL2
+Text Domain: amcharts
+Domain Path: /langs
 
-Copyright 2013 Martynas Majeris (email : martynas@amcharts.com)
+Copyright 2013-2017 Martynas Majeris (email : martynas@amcharts.com)
 
 This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License, version 2, as 
@@ -28,7 +30,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
 */
 
 // defaults
-define( 'AMCHARTS_VERSION', '1.1.3' );
+define( 'AMCHARTS_VERSION', '1.1.4' );
 define( 'AMCHARTS_BASE', __FILE__ );
 define( 'AMCHARTS_DIR', plugin_dir_path( __FILE__ ) );
 define( 'AMCHARTS_BASE_URL', plugins_url( '', __FILE__ ) );
