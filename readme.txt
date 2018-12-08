@@ -2,8 +2,8 @@
 Contributors: martynasma
 Tags: charts, maps, amcharts, ammap, javascript charts, javascript maps
 Requires at least: 3.0
-Tested up to: 4.9.2
-Stable tag: 1.1.6
+Tested up to: 5.0
+Stable tag: 1.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -37,9 +37,13 @@ If you choose to install in manually, make sure all the files from the downloade
 
 == Frequently Asked Questions ==
 
-= Does this plugin work with the free/commercial versions of amCharts libraries =
+= Does this plugin work with the free/commercial versions of amCharts libraries? =
 
 Yes. You can either set the plugin to use publically available libraries loaded from www.amcharts.com or from your local server.
+
+= Which version of amCharts library does the plugin use?
+
+Plugin will use amCharts 4 when installed anew. You are able to switch between versions in plugin's settings.
 
 = Will I be able to visually edit settings and data? =
 
@@ -119,6 +123,9 @@ Yup. It fully supports WPML. You can create language-specific versions of the ch
 7. The chart shortcodes are replaced with the actual charts when page renders.
 
 == Changelog ==
+
+= 1.2 =
+* Added amCharts 4 support with switcher between two amCharts versions
 
 = 1.1.6 =
 * Upgraded CodeMirror to a latest version
