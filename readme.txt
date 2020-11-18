@@ -1,9 +1,10 @@
 === amCharts: Charts and Maps ===
 Contributors: martynasma
 Tags: charts, maps, amcharts, ammap, javascript charts, javascript maps
-Requires at least: 3.0
-Tested up to: 5.7
-Stable tag: 1.2.4
+Requires at least: 3.5
+Tested up to: 5.6
+Version: 1.3
+Stable tag: 1.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -136,7 +137,7 @@ Yup. It fully supports WPML. You can create language-specific versions of the ch
 
 == Changelog ==
 
-= 1.2.4 =
+= 1.3 =
 * Chart popup will now open faster since it uses built-in "thickbox" and in-line code rather than `<iframe>`.
 * Some PHP warnings has been fixed in debug mode.
 * Plugin now uses CodeMirror library bundled with WP if available.
