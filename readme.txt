@@ -2,14 +2,26 @@
 Contributors: martynasma
 Tags: charts, maps, amcharts, ammap, javascript charts, javascript maps
 Requires at least: 3.0
-Tested up to: 5.5
-Stable tag: 1.2.3
+Tested up to: 5.7
+Stable tag: 1.2.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
 Allows to easily add interactive charts and maps using amCharts libraries.
 
 == Description ==
+
+= Important disclaimer =
+
+This plugin loads JavaScript libraries from external amCharts CDN which is a free **service** provided by amCharts.
+
+amCharts provides their libraries completely free without any caps to functionality on a sole condition, that small contribution is automatically displayed on all chart produced by amCharts library. The contribution comes from amCharts libraries/service and is not added by this plugin.
+
+Related links:
+* [Free usage terms / license of the amCharts library](https://github.com/amcharts/amcharts4/blob/master/dist/script/LICENSE)
+* [amCharts privacy policy](https://www.amcharts.com/privacy-policy/)
+
+= What is it? =
 
 Ever tried getting JavaScript content into your Wordpress posts or pages? Yeah, that's impossible. WP strips down all
 the JavaScript.
@@ -123,6 +135,11 @@ Yup. It fully supports WPML. You can create language-specific versions of the ch
 7. The chart shortcodes are replaced with the actual charts when page renders.
 
 == Changelog ==
+
+= 1.2.4 =
+* Chart popup will now open faster since it uses built-in "thickbox" and in-line code rather than `<iframe>`.
+* Some PHP warnings has been fixed in debug mode.
+* Plugin now uses CodeMirror library bundled with WP if available.
 
 = 1.2.3 =
 * CodeMirror dependency is no longer included in all Admin pages, just the ones that are related to amCharts.

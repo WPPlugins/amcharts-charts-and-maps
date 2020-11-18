@@ -101,16 +101,16 @@ function amcharts_settings_show() {
     foreach ( $chart_types as $chart_type => $chart_type_name ) {
       $settings['chart_types'][$chart_type] = array(
         'default_resources'   => trim( $_POST['chart_types'][$chart_type]['default_resources'] ),
-        'custom_resources'    => (int) $_POST['chart_types'][$chart_type]['custom_resources'],
+        'custom_resources'    => isset( $_POST['chart_types'][$chart_type]['custom_resources'] ) ? (int) $_POST['chart_types'][$chart_type]['custom_resources'] : 0,
         'default_html'        => trim( $_POST['chart_types'][$chart_type]['default_html'] ),
         'default_javascript'  => trim( $_POST['chart_types'][$chart_type]['default_javascript'] )
       );
     }
     
     // strip slashes if any
-    if ( !get_magic_quotes_gpc() ) {
-      $settings = stripslashes_deep( $settings );
-    }
+    //if ( !get_magic_quotes_gpc() ) {
+    $settings = stripslashes_deep( $settings );
+    //}
 
     // handle version switch
     if (isset( $_POST['switch_version'] ) && $_POST['target_version'] != $settings['version']) {
@@ -139,9 +139,9 @@ function amcharts_settings_show() {
           'default_javascript'  => amcharts_get_default( $chart_type, 'javascript', $settings['version'] )
         );
 
-        if ( $load_resources ) {
-          $settings['chart_types'][$chart_type]['default_resources'] = amcharts_get_resources( $libs, $settings['resources'] );
-        }
+        //if ( $load_resources ) {
+        $settings['chart_types'][$chart_type]['default_resources'] = amcharts_get_resources( $libs, $settings['resources'] );
+        //}
       }
 
     }
@@ -233,8 +233,8 @@ function amcharts_settings_show() {
                 echo 'remote' == $settings['location'] ? ' checked="checked"' : '';
               ?> /> <?php _e( 'Resources are stored remotely ', 'amcharts' ); ?></label>
             </p>
-            <p class="description"><?php _e( 'The free versions of libraries will be loaded from www.amcharts.com. These are fully functional but will show a small branding link on charts or maps.', 'amcharts' ); ?></p>
-            <p class="description"><?php _e( 'Want a link-free version? <a href="http://www.amcharts.com/online-store/" target="_blank">Purchase a commercial version</a> and help the development of this product as well as increase your karma points in the process.', 'amcharts' ); ?></p>
+            <p class="description"><?php _e( 'Load libraries from amCharts CDN service. As per amCharts <a href="https://github.com/amcharts/amcharts4/blob/master/dist/script/LICENSE" target="_blank">free use requirements</a>, the libraries will show a small branding link on the charts.', 'amcharts' ); ?></p>
+            <p class="description"><?php _e( 'Commercial license holders can disable branding via code provided during purchase of such license.', 'amcharts' ); ?></p>
           </fieldset>
         </td>
       </tr>
